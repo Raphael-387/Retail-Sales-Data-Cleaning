@@ -13,14 +13,6 @@ Cleaning a retail sales dataset with **Microsoft Excel** and **Power Query**, wi
 
 Total revenue after cleaning: **774,330** (priced orders, including returns).
 
-## Files
-
-| File | Description |
-|---|---|
-| [retail-sales-raw.csv](retail-sales-raw.csv) | Input data, unchanged |
-| [retail-sales-clean.csv](retail-sales-clean.csv) | Cleaned output |
-| [quality_log.csv](quality_log.csv) | Issues, actions and affected order IDs |
-| 
 
 ## Cleaning Process
 
