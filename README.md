@@ -20,8 +20,7 @@ Total revenue after cleaning: **774,330** (priced orders, including returns).
 | [retail-sales-raw.csv](retail-sales-raw.csv) | Input data, unchanged |
 | [retail-sales-clean.csv](retail-sales-clean.csv) | Cleaned output |
 | [quality_log.csv](quality_log.csv) | Issues, actions and affected order IDs |
-| [retail-sales-cleaning.xlsx](retail-sales-cleaning.xlsx) | Excel workbook with the Power Query steps |
-| [screenshots/](screenshots) | Validation evidence |
+| 
 
 ## Cleaning Process
 
