@@ -1,4 +1,4 @@
-# Retail-Sales-Data-Cleaning# Retail Sales Data Cleaning Project
+# Retail-Sales-Data-Cleaning
 
 ## Overview
 I cleaned a retail sales dataset using **Excel** and **Power Query**, checking for duplicate orders, invalid dates and missing prices.
