@@ -1,0 +1,5 @@
+column,issue,rows_affected,action,order_ids
+category,Extra spaces or lowercase text,9,Trimmed and capitalized,ORD-0164; ORD-0141; ORD-0118; ORD-0003; ORD-0003; ORD-0026; ORD-0049; ORD-0072; ORD-0095
+order_id,Exact duplicate rows (extra copies),25,Removed extra copies,ORD-0004; ORD-0013; ORD-0002; ORD-0001; ORD-0003; ORD-0007; ORD-0016; ORD-0024; ORD-0011; ORD-0012; ORD-0009; ORD-0008; ORD-0019; ORD-0018; ORD-0022; ORD-0021; ORD-0006; ORD-0025; ORD-0005; ORD-0014; ORD-0023; ORD-0010; ORD-0020; ORD-0015; ORD-0017
+date,Invalid date text (after deduplication),10,Set blank and flagged,ORD-0018; ORD-0137; ORD-0154; ORD-0069; ORD-0001; ORD-0035; ORD-0052; ORD-0086; ORD-0103; ORD-0120
+unit_price,Missing price (after deduplication),8,Kept blank and flagged,ORD-0149; ORD-0002; ORD-0065; ORD-0044; ORD-0086; ORD-0128; ORD-0107; ORD-0023
